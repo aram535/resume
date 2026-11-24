@@ -1,0 +1,19 @@
+{
+  "name": "resume",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds index.html, plain-text and Typst PDF resume outputs from resume.yaml",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs all",
+    "build:html": "node scripts/build.mjs html",
+    "build:txt": "node scripts/build.mjs txt",
+    "build:md": "node scripts/build.mjs md",
+    "build:career-ops": "node scripts/build.mjs md --md-out ../career-ops/cv.md",
+    "build:pdf": "node scripts/build.mjs pdf",
+    "test": "node --test \"scripts/**/*.test.mjs\""
+  },
+  "dependencies": {
+    "js-yaml": "5.5.0"
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>{{NAME}} - Resume</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="The resume of {{NAME}}" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;1,700&display=swap" rel="stylesheet" />
+    <link type="text/css" rel="stylesheet" href="css/resume.css" />
+    <!--[if lt IE 9]>
+		<script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+		<![endif]-->
+</head>
+
+<body>
+    <div id="bg"></div>
+    <div id="cv">
+        <div class="mainDetails">
+            <div id="name">
+                <h1>{{NAME}}</h1>
+                <h2>{{HEADLINE}}</h2>
+            </div>
+            <div id="contactDetails">
+                <ul>
+{{CONTACT}}
+                    <li class="social-icon">
+                        <a href="{{LINKEDIN_URL}}" target="_blank" rel="noopener noreferrer">
+                            <img src="images/linkedin-icon_24x24.png" alt="linkedin" height="24" width="24"
+                                id="linkedin" />
+                        </a>
+                    </li>
+                    <li class="social-icon">
+                        <a href="assets/aram-mirzadeh-resume.pdf">
+                            <img src="images/pdf-icon_24x24.png" id="pdf-dl" width="24" height="24"
+                                alt="{{NAME}} Resume PDF" />
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="clear"></div>
+        </div>
+        <div id="mainArea">
+{{SECTIONS}}
+        </div>
+    </div>
+    <script defer
+        src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+        integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg=="
+        data-cf-beacon='{"version":"2024.11.0","token":"f237ed9722734e6c8ebf6dd52fab99aa","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

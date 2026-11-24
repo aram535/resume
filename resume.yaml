@@ -1,0 +1,171 @@
+# Single source of truth for the resume.
+# Rendered to index.html and assets/aram-mirzadeh-resume.txt by scripts/build.mjs,
+# and to assets/aram-mirzadeh-resume.pdf by typst/resume.typ.
+# Plain text only; each renderer handles its own escaping.
+
+name: Aram Mirzadeh
+
+contact:
+  email: resume@mirzadeh.us
+  website:
+    url: https://www.mirzadeh.us
+    label: www.mirzadeh.us
+  linkedin:
+    url: https://www.linkedin.com/in/arammirzadeh/
+    label: linkedin.com/in/arammirzadeh
+  location: Remote - New York, US
+
+headline: Senior Lead Platform Engineer | Secrets Management, IaC & Observability
+
+executive_summary:
+  text: >-
+    Platform engineer specializing in HashiCorp Vault Enterprise and secrets management. Lead ADP's mission-critical Vault platform (1B+ requests/month, 18 months of 100% uptime), bringing an automation-first approach to security, reliability, and developer self-service.
+
+experience:
+  - company: Automatic Data Processing, LLC (ADP)
+    location: Parsippany, NJ (Remote)
+    roles:
+      - title: Senior Lead Application Developer (Vault Platform Engineering)
+        tenure: (Current)
+        start: Nov 2021
+        end: Present
+      - title: Vault Consultant / SME (via NTT Data)
+        tenure: (6 months)
+        start: May 2021
+        end: Nov 2021
+    bullets:
+      - >-
+        Own the architecture and operation of ADP's enterprise HashiCorp Vault platform - 3 multi-region production Vault Enterprise clusters on AWS with paired DR - growing adoption to hundreds of application teams and ~4,000 to 10,000+ secrets, now serving 1B+ requests per month.
+      - >-
+        Sustained 18 months of 100% uptime across a dozen zero-downtime upgrades and DR exercises; lead cluster lifecycle, incident response, and root-cause analysis, hardening Raft quorum resilience and recovery runbooks.
+      - >-
+        Own all platform infrastructure as code (Terraform, Packer, AWS EC2, Auto Scaling Groups, IAM) through a Bitbucket / Jenkins / Artifactory GitOps pipeline.
+      - >-
+        Build Go and Python SDKs and tooling that automate Vault authentication, inventory, access review, and policy-drift detection; lead migrations off legacy services.
+      - >-
+        Designed and built the platform's observability and alerting stack (Grafana, Loki, Mimir, Prometheus, Splunk, Dynatrace) with severity-routed notifications; its telemetry drives capacity planning and underpinned securing a 5-year enterprise license renewal.
+      - >-
+        Lead security, compliance, and identity architecture - Sentinel policy-as-code guardrails, customer-managed key custody, CVE/SCA remediation, and NIST 800-53 and PCI audit remediation - while modernizing authentication across Active Directory/LDAP, Kubernetes, and SAML/OIDC.
+      - >-
+        Drove enterprise adoption through a fully automated ServiceNow onboarding pipeline, a secrets-reduction partnership with InfoSec, and AI-powered ChatOps support bots that replaced multiple full-time support roles; lead enablement through office hours, architecture reviews, and the "Learn2Vault" series.
+
+  - company: Megabyte Consulting
+    location: Centereach, NY (Remote)
+    roles:
+      - title: Owner / Principal Consultant
+        tenure: (2 years)
+        start: "2019"
+        end: "2021"
+    bullets:
+      - >-
+        Integrated HashiCorp Vault into client Jenkins and GitLab CI pipelines so builds retrieved credentials at runtime instead of storing them in jobs or repositories.
+      - >-
+        Migrated hardcoded and plaintext credentials from application configs, Jenkins credential stores, and environment files into Vault, establishing centralized secret lifecycle management.
+      - >-
+        Integrated client Java services with Vault to retrieve secrets at runtime, removing credentials from application code and configuration.
+      - >-
+        Designed and standardized CI/CD pipelines for distributed Java teams using Jenkins, GitLab CI, Git, and JFrog Artifactory - automating builds, artifact management, and releases to reduce build times and manual hand-offs.
+      - >-
+        Shifted security left by integrating Software Composition Analysis (JFrog Xray) and code-quality scanning (SonarQube) directly into pipelines, enforcing open-source dependency vulnerability and license checks.
+      - >-
+        Refactored and performance-tuned client Java services and containerized builds with Docker for consistent, repeatable deployments.
+
+  - company: NTT, Ltd.
+    extended: (formerly Dimension Data)
+    location: Hauppauge, NY (Remote)
+    roles:
+      - title: System Architect / Technical Product Owner
+        tenure: (17 years)
+        start: "2002"
+        end: "2019"
+    bullets:
+      - >-
+        Designed, built, and ran a SaaS network-assessment platform and 16TB data lake that generated $100M in direct annual sales and $800M in annual follow-on revenue at peak (~600 customer assessments per year) and powered the Gartner-cited "Network Barometer Report".
+      - >-
+        Founded the company-wide "Global DevOps Tools" platform (GitLab CI/CD, JFrog Artifactory/Xray, SonarQube, HashiCorp Vault), delivering $3M in direct cost savings plus multi-million licensing consolidation; its patterns were later adopted across Dimension Data business units.
+      - >-
+        Introduced HashiCorp Vault to the organization (~2017, Vault 0.7 era), implementing a globally fault-tolerant, highly available secrets-management platform with OTP authentication and SSH CA capabilities.
+      - >-
+        Technical Product Manager for three global products (Assessment Automation, Innersourcing, Global DevOps Tools); managed an international engineering team of up to 15 (5 core FTEs plus contractors) building Java web and backend services, with hire/fire authority and roadmap ownership.
+
+skills:
+  - category: Secrets Management & Identity
+    items:
+      - HashiCorp Vault Enterprise
+      - HashiCorp Sentinel
+      - PKI
+      - Certificate Lifecycle Management
+      - Static and Dynamic Secret Lifecycle
+      - SAML
+      - OIDC
+      - LDAP / Active Directory
+      - MFA
+  - category: Vault Engines & Auth Methods
+    items:
+      - KV v2
+      - Dynamic Database Secrets
+      - Transit
+      - SSH
+      - AppRole
+      - Kubernetes Auth
+      - AWS IAM Auth
+      - Cert Auth
+      - Raft Integrated Storage
+      - DR Replication
+      - Multi-tenant Namespaces
+  - category: Security & Compliance
+    items:
+      - DevSecOps
+      - Software Composition Analysis (SCA)
+      - High Availability / Disaster Recovery
+      - NIST 800-53
+      - PCI
+  - category: Databases
+    items:
+      - Oracle
+      - PostgreSQL
+      - MySQL
+      - Snowflake
+  - category: Infrastructure as Code & Automation
+    items:
+      - HashiCorp Terraform
+      - HashiCorp Packer
+      - Ansible
+      - Bash / Shell scripting
+      - ServiceNow
+  - category: Cloud, Linux & Containers
+    items:
+      - AWS Architecture - EC2, ASG, ALB, S3, IAM, KMS, Route 53
+      - Linux - RHEL 8/9/10, Ubuntu
+      - Docker
+  - category: Languages
+    items:
+      - Go (Golang)
+      - Python
+      - Bash
+      - Java
+      - JavaScript / TypeScript
+  - category: Observability
+    items:
+      - Grafana LGTM Stack (Loki, Grafana, Tempo, Mimir, Alloy)
+      - Prometheus
+      - Splunk Enterprise (SPL, SPL2)
+      - Dynatrace
+  - category: CI/CD & Source Control
+    items:
+      - GitOps
+      - Jenkins
+      - GitLab CI
+      - Bitbucket
+      - Git
+      - GitHub
+      - JFrog Artifactory
+      - JFrog Xray
+      - SonarQube
+
+certifications:
+  - "HashiCorp Certified: Vault Associate"
+  - "HashiCorp Certified: Terraform Associate"
+
+education:
+  - University of Phoenix - Bachelor's Degree, eBusiness
