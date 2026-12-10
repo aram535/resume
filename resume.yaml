@@ -15,11 +15,11 @@ contact:
     label: linkedin.com/in/arammirzadeh
   location: Remote - New York, US
 
-headline: Senior Lead Platform Engineer | Secrets Management, IaC & Observability
+headline: Senior Lead Platform Engineer | HashiCorp Vault, Terraform & AWS | DevSecOps & Observability
 
 executive_summary:
   text: >-
-    Platform engineer specializing in HashiCorp Vault Enterprise and secrets management. Lead ADP's mission-critical Vault platform (1B+ requests/month, 18 months of 100% uptime), bringing an automation-first approach to security, reliability, and developer self-service.
+    Platform and DevSecOps engineer specializing in HashiCorp Vault Enterprise and secrets management. Lead ADP's mission-critical, enterprise-scale Vault platform (18 months of 100% uptime), with all infrastructure managed as code (Terraform, Packer) on AWS, delivered through CI/CD pipelines, and integrated with workloads across 200+ Kubernetes clusters. Bring an automation-first approach to security, reliability, observability, and developer self-service. HashiCorp Certified: Vault and Terraform Associate.
 
 experience:
   - company: Automatic Data Processing, LLC (ADP)
@@ -35,11 +35,13 @@ experience:
         end: Nov 2021
     bullets:
       - >-
-        Own the architecture and operation of ADP's enterprise HashiCorp Vault platform - 3 multi-region production Vault Enterprise clusters on AWS with paired DR - growing adoption to hundreds of application teams and ~4,000 to 10,000+ secrets, now serving 1B+ requests per month.
+        Own the architecture and operation of ADP's enterprise HashiCorp Vault platform - multiple production Vault Enterprise clusters across AWS regions with paired DR - growing adoption to hundreds of application teams and an enterprise-scale secrets inventory and request volume.
       - >-
         Sustained 18 months of 100% uptime across a dozen zero-downtime upgrades and DR exercises; lead cluster lifecycle, incident response, and root-cause analysis, hardening Raft quorum resilience and recovery runbooks.
       - >-
-        Own all platform infrastructure as code (Terraform, Packer, AWS EC2, Auto Scaling Groups, IAM) through a Bitbucket / Jenkins / Artifactory GitOps pipeline.
+        Own all platform infrastructure as code - Terraform and Packer on AWS (EC2, Auto Scaling Groups, IAM) - delivered through Bitbucket / Jenkins / Artifactory CI/CD pipelines using GitOps workflows.
+      - >-
+        Manage Vault Agent secrets delivery (init-container and sidecar patterns) to application workloads across 200+ Kubernetes clusters using Kubernetes auth, so services retrieve secrets at runtime.
       - >-
         Build Go and Python SDKs and tooling that automate Vault authentication, inventory, access review, and policy-drift detection; lead migrations off legacy services.
       - >-
@@ -138,6 +140,7 @@ skills:
       - AWS Architecture - EC2, ASG, ALB, S3, IAM, KMS, Route 53
       - Linux - RHEL 8/9/10, Ubuntu
       - Docker
+      - Kubernetes - Vault Agent Injector (init / sidecar)
   - category: Languages
     items:
       - Go (Golang)
@@ -159,6 +162,7 @@ skills:
       - Bitbucket
       - Git
       - GitHub
+      - GitHub Actions
       - JFrog Artifactory
       - JFrog Xray
       - SonarQube
