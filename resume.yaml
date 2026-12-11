@@ -27,12 +27,8 @@ experience:
     roles:
       - title: Senior Lead Application Developer (Vault Platform Engineering)
         tenure: (Current)
-        start: Nov 2021
-        end: Present
-      - title: Vault Consultant / SME (via NTT Data)
-        tenure: (6 months)
         start: May 2021
-        end: Nov 2021
+        end: Present
     bullets:
       - >-
         Own the architecture and operation of ADP's enterprise HashiCorp Vault platform - multiple production Vault Enterprise clusters across AWS regions with paired DR - growing adoption to hundreds of application teams and an enterprise-scale secrets inventory and request volume.
