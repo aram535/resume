@@ -39,7 +39,7 @@ Owner / Principal Consultant | 2019 - 2021
 NTT, Ltd. (formerly Dimension Data) - Hauppauge, NY (Remote)
 System Architect / Technical Product Owner | 2002 - 2019
 
-- Designed, built, and ran a SaaS network-assessment platform and 16TB data lake that generated $100M in direct annual sales and $800M in annual follow-on revenue at peak (~600 customer assessments per year) and powered the Gartner-cited "Network Barometer Report".
+- Designed, built, and ran a SaaS network-assessment platform and 16TB data lake that delivered ~600 customer assessments per year at peak and powered the Gartner-cited "Network Barometer Report".
 - Founded the company-wide "Global DevOps Tools" platform (GitLab CI/CD, JFrog Artifactory/Xray, SonarQube, HashiCorp Vault), delivering $3M in direct cost savings plus multi-million licensing consolidation; its patterns were later adopted across Dimension Data business units.
 - Introduced HashiCorp Vault to the organization (~2017, Vault 0.7 era), implementing a globally fault-tolerant, highly available secrets-management platform with OTP authentication and SSH CA capabilities.
 - Technical Product Manager for three global products (Assessment Automation, Innersourcing, Global DevOps Tools); managed an international engineering team of up to 15 (5 core FTEs plus contractors) building Java web and backend services, with hire/fire authority and roadmap ownership.
