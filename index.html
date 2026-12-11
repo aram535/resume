@@ -19,7 +19,7 @@
         <div class="mainDetails">
             <div id="name">
                 <h1>Aram Mirzadeh</h1>
-                <h2>Senior Lead Platform Engineer | Secrets Management, IaC &amp; Observability</h2>
+                <h2>Senior Lead Platform Engineer | HashiCorp Vault, Terraform &amp; AWS | DevSecOps &amp; Observability</h2>
             </div>
             <div id="contactDetails">
                 <ul>
@@ -50,7 +50,7 @@
                         <h1>Executive Summary</h1>
                     </div>
                     <div class="sectionContent">
-                        <p>Platform engineer specializing in HashiCorp Vault Enterprise and secrets management. Lead ADP's mission-critical Vault platform (1B+ requests/month, 18 months of 100% uptime), bringing an automation-first approach to security, reliability, and developer self-service.</p>
+                        <p>Platform and DevSecOps engineer specializing in HashiCorp Vault Enterprise and secrets management. Lead ADP's mission-critical, enterprise-scale Vault platform (18 months of 100% uptime), with all infrastructure managed as code (Terraform, Packer) on AWS, delivered through CI/CD pipelines, and integrated with workloads across 200+ Kubernetes clusters. Bring an automation-first approach to security, reliability, observability, and developer self-service. HashiCorp Certified: Vault and Terraform Associate.</p>
                     </div>
                 </article>
                 <div class="clear"></div>
@@ -66,16 +66,13 @@
                         </h1>
                         <h2>
                             <span class="title">Senior Lead Application Developer (Vault Platform Engineering)</span>
-                            <span class="duration">(Current) Nov 2021 - Present</span>
-                        </h2>
-                        <h2>
-                            <span class="title">Vault Consultant / SME (via NTT Data)</span>
-                            <span class="duration">(6 months) May 2021 - Nov 2021</span>
+                            <span class="duration">(Current) May 2021 - Present</span>
                         </h2>
                         <ul class="subItems">
-                            <li>Own the architecture and operation of ADP's enterprise HashiCorp Vault platform - 3 multi-region production Vault Enterprise clusters on AWS with paired DR - growing adoption to hundreds of application teams and ~4,000 to 10,000+ secrets, now serving 1B+ requests per month.</li>
+                            <li>Own the architecture and operation of ADP's enterprise HashiCorp Vault platform - multiple production Vault Enterprise clusters across AWS regions with paired DR - growing adoption to hundreds of application teams and an enterprise-scale secrets inventory and request volume.</li>
                             <li>Sustained 18 months of 100% uptime across a dozen zero-downtime upgrades and DR exercises; lead cluster lifecycle, incident response, and root-cause analysis, hardening Raft quorum resilience and recovery runbooks.</li>
-                            <li>Own all platform infrastructure as code (Terraform, Packer, AWS EC2, Auto Scaling Groups, IAM) through a Bitbucket / Jenkins / Artifactory GitOps pipeline.</li>
+                            <li>Own all platform infrastructure as code - Terraform and Packer on AWS (EC2, Auto Scaling Groups, IAM) - delivered through Bitbucket / Jenkins / Artifactory CI/CD pipelines using GitOps workflows.</li>
+                            <li>Manage Vault Agent secrets delivery (init-container and sidecar patterns) to application workloads across 200+ Kubernetes clusters using Kubernetes auth, so services retrieve secrets at runtime.</li>
                             <li>Build Go and Python SDKs and tooling that automate Vault authentication, inventory, access review, and policy-drift detection; lead migrations off legacy services.</li>
                             <li>Designed and built the platform's observability and alerting stack (Grafana, Loki, Mimir, Prometheus, Splunk, Dynatrace) with severity-routed notifications; its telemetry drives capacity planning and underpinned securing a 5-year enterprise license renewal.</li>
                             <li>Lead security, compliance, and identity architecture - Sentinel policy-as-code guardrails, customer-managed key custody, CVE/SCA remediation, and NIST 800-53 and PCI audit remediation - while modernizing authentication across Active Directory/LDAP, Kubernetes, and SAML/OIDC.</li>
@@ -182,6 +179,7 @@
                             <li>AWS Architecture - EC2, ASG, ALB, S3, IAM, KMS, Route 53</li>
                             <li>Linux - RHEL 8/9/10, Ubuntu</li>
                             <li>Docker</li>
+                            <li>Kubernetes - Vault Agent Injector (init / sidecar)</li>
                         </ul>
                         <h3 class="skillHeader">Languages</h3>
                         <ul class="keySkills">
@@ -206,6 +204,7 @@
                             <li>Bitbucket</li>
                             <li>Git</li>
                             <li>GitHub</li>
+                            <li>GitHub Actions</li>
                             <li>JFrog Artifactory</li>
                             <li>JFrog Xray</li>
                             <li>SonarQube</li>
