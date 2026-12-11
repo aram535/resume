@@ -18,13 +18,13 @@ Automatic Data Processing, LLC (ADP) - Parsippany, NJ (Remote)
 Senior Lead Application Developer (Vault Platform Engineering) | May 2021 - Present
 
 - Own the architecture and operation of ADP's enterprise HashiCorp Vault platform - multiple production Vault Enterprise clusters across AWS regions with paired DR - growing adoption to hundreds of application teams and an enterprise-scale secrets inventory and request volume.
-- Sustained 18 months of 100% uptime across a dozen zero-downtime upgrades and DR exercises; lead cluster lifecycle, incident response, and root-cause analysis, hardening Raft quorum resilience and recovery runbooks.
+- Sustained 18 months of 100% uptime across a dozen zero-downtime upgrades and DR exercises; lead cluster lifecycle, incident response, and root-cause analysis, and maintain recovery runbooks.
 - Own all platform infrastructure as code - Terraform and Packer on AWS (EC2, Auto Scaling Groups, IAM) - delivered through Bitbucket / Jenkins / Artifactory CI/CD pipelines using GitOps workflows.
 - Manage Vault Agent secrets delivery (init-container and sidecar patterns) to application workloads across 200+ Kubernetes clusters using Kubernetes auth, so services retrieve secrets at runtime.
 - Build Go and Python SDKs and tooling that automate Vault authentication, inventory, access review, and policy-drift detection; lead migrations off legacy services.
-- Designed and built the platform's observability and alerting stack (Grafana, Loki, Mimir, Prometheus, Splunk, Dynatrace) with severity-routed notifications; its telemetry drives capacity planning and underpinned securing a 5-year enterprise license renewal.
-- Lead security, compliance, and identity architecture - Sentinel policy-as-code guardrails, customer-managed key custody, CVE/SCA remediation, and NIST 800-53 and PCI audit remediation - while modernizing authentication across Active Directory/LDAP, Kubernetes, and SAML/OIDC.
-- Drove enterprise adoption through a fully automated ServiceNow onboarding pipeline, a secrets-reduction partnership with InfoSec, and AI-powered ChatOps support bots that replaced multiple full-time support roles; lead enablement through office hours, architecture reviews, and the "Learn2Vault" series.
+- Designed and built the platform's observability and alerting stack (Grafana, Loki, Mimir, Prometheus, Splunk, Dynatrace) with severity-routed notifications; its telemetry drives capacity planning.
+- Lead security, compliance, and identity architecture - Sentinel policy-as-code guardrails, CVE/SCA remediation, and NIST 800-53 and PCI audit remediation - while modernizing authentication across Active Directory/LDAP, Kubernetes, and SAML/OIDC.
+- Drove enterprise adoption through a fully automated ServiceNow onboarding pipeline, a secrets-reduction partnership with InfoSec, and AI-powered ChatOps support bots; lead enablement through office hours and architecture reviews.
 
 Megabyte Consulting - Centereach, NY (Remote)
 Owner / Principal Consultant | 2019 - 2021
